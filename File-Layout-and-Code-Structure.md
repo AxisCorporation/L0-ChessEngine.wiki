@@ -20,9 +20,34 @@ The view, which is often written as a MainWindow class, is what is responsible f
 > While I won't give examples of how to implement these components, you can find documentation and examples for it on the Avalonia website, and hopefully this makes the documentation easier to absorb.
 ***
 ### Folders
-* Folders: Models, View Models, and Views
+* Assets
+
+Art, 2D Models, SFX
+
+* Models, View Models, and Views
+
+Self explanatory, see above
+
+* Docs
+
+This is for Github related permissions - feel free to ignore
+
+* Bin
+
+Stands for binaries, your project will manage these automatically - feel free to ignore
 ***
 ### Files
 
+* Program.cs
+
+The entry point for our program, although no coding will be done here
+
+* App.axaml.cs
+
+The initialization of our app, no coding will be done here
+
+* MainWindow.axaml.cs
+
+The "view" portion of our MVVM, see _Code Structure and the MVVM Pattern_ above.
 
 
