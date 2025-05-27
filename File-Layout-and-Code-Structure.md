@@ -11,7 +11,7 @@ A model is straightforward, this is a class that holds your data, whether its st
 
 * View Model
 
-The view model is what contributes the most complexity to our UI. You can think of it as a UI wrapper for our model. This is where our event handlers and other logic for manipulating our data are implemented. 
+> The view model is what contributes the most complexity to our UI. You can think of it as a UI wrapper for our model. This is where our event handlers and other logic for manipulating our data are implemented. 
 
 * View
 
@@ -20,5 +20,4 @@ The view, which is often written as a MainWindow class, is what is responsible f
 While I won't give examples of how to implement these components, you can find documentation and examples for it on the Avalonia website, and hopefully this makes the documentation easier to absorb.
 ***
 ### Folders & Files
-> test 
 * App.axaml
