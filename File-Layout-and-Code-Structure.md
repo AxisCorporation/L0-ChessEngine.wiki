@@ -6,6 +6,7 @@ Our project uses the Avalonia framework, which allows us to implement the MVVM P
 
 I'll explain each component of this pattern:
 * Model
+
 A model is straightforward, this is a class that holds your data, whether its strings, ints, or other data types.
 
 * View Model
