@@ -5,6 +5,7 @@ In this page, I'll explain the purpose of each file/folder, as well as our code 
 
 /-  
 | - /Assets  
+|  
 | - /Models  
 |  
 | - /View Models  
