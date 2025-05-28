@@ -25,21 +25,21 @@ The view, which is often written as a MainWindow class, is what is responsible f
 ## File Structure
 
 
-|
-| - Assets: Art, 2D Models, SFX
-|
-| - Models: See Above
-|
-| - View Models: See Above
-|
-| - Views: See Above
-|
-| - Docs: Any othe additional documentations not found in the WiKi, like UML Class diagrams.
-|
-| - Program.cs
-| - App.axaml
-| - MainWindow.axaml.cs
-|
+|  
+| - Assets: Art, 2D Models, SFX  
+|  
+| - Models: See Above  
+|  
+| - View Models: See Above  
+|  
+| - Views: See Above  
+|  
+| - Docs: Any othe additional documentations not found in the WiKi, like UML Class diagrams.  
+|  
+| - Program.cs  
+| - App.axaml  
+| - MainWindow.axaml.cs  
+|  
 \-
 ***
 
