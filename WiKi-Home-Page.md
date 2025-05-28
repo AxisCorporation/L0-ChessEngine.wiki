@@ -5,15 +5,15 @@ In this page, I'll explain the purpose of each file/folder, as well as our code 
 
 \-  
 |  
-| - Assets  
+| - /Assets  
 |  
-| - Models  
+| - /Models  
 |  
-| - View Models  
+| - /View Models  
 |  
-| - Views  
+| - /Views  
 |  
-| - Docs  
+| - /Docs  
 |  
 | - Program.cs  
 | - App.axaml  
