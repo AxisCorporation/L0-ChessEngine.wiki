@@ -23,7 +23,8 @@ The view, which is often written as a MainWindow class, is what is responsible f
 ***
 
 ## File Structure
--
+
+
 |
 |-Assets: Art, 2D Models, SFX
 |
@@ -39,7 +40,7 @@ The view, which is often written as a MainWindow class, is what is responsible f
 |-App.axaml
 |-MainWindow.axaml.cs
 |
--
+\-
 ***
 
 
