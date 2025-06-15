@@ -10,14 +10,12 @@ Now, if you are unaware of what an enum is, please refer [here](https://learn.mi
 
 What this allows us to do is that we can use Binary Operations, like the *OR* operation, to very convinently and easily assign the Type of a Chess Piece. For example, let's say we want to represent a White Pawn. In order to do this we will take take the value of a Pawn from the enum using `PieceType.Pawn` and we will take the value for the Colour White usiing `PieceType.White` and perform the BitWise **OR** operation, this will give us the resulting value for a White Pawn.
 
-<div align="center">
 <pre>
    00 001 -> Value for a Pawn = 1
 OR 01 000 -> Value for White = 8
 ---------
    01 001 -> Value for a White Pawn = 9
 </pre>
-</div>
 
 Further Examples:
 
@@ -43,14 +41,12 @@ The two Properties are:
 
 `IsWhite` is a get only property that uses Bit Operations to automatically check if the Colour is white. By using the **AND** operation we can check for the Colour of any piece. Let's say we have a White Rook, this is how the logic would look like.
 
-<div align="center">
 <pre>
     01 100 -> Value for a White Rook= 12
 AND 01 000 -> Value for White = 8
 ---------
     01 000 -> Value for a White Pawn = 8
 </pre>
-</div>
 
 So `if (myChessPiece.Type & PieceType.White == PieceType.White) Console.WriteLine("The Piece is White!");` and hence we can use similar operations to check for Colour and Type.
 
