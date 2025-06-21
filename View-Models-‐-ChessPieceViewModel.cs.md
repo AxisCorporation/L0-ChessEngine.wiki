@@ -1,5 +1,5 @@
 
-## Properties
+## Fields
 - `_piece` -> `ChessPiece`
 
 The `ChessPiece` model that the View-Model stores. Storing it in the View-Model allows for easier interaction between the front-end and back-end logic when passing arguments for method parameters.
