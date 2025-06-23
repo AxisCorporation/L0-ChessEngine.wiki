@@ -10,4 +10,4 @@ The Content Control tag here is a acting as a place holder for any other content
 
 ## Code-Behind
 
-In the constructor we make a `var menuView = new MainMenuView(this);` and we use the `SetMainContent(UserControl control) => MainContent.Content = control;` function to place our [MenuView](Views/MainMenuView.axaml) variable to display in place of our place holder.
+In the constructor we make a `var menuView = new MainMenuView(this);` and we use the `SetMainContent(UserControl control) => MainContent.Content = control;` function to place our [MenuView](Views-MainMenuView.axaml) variable to display in place of our place holder.
