@@ -5,18 +5,33 @@ In this page, I'll explain the purpose of each file/folder, as well as our code 
 ## File Structure
 
 /-  
-| - /Assets  
-|  
-| - /Models  
-|  
-| - /View Models  
-|  
-| - /Views  
-|  
-| - /Docs  
-|  
-| - Program.cs  
-| - App.axaml  
-| - MainWindow.axaml.cs  
-|  
+├─ /Assets  
+│  ├─ /Images  
+│  └─ /Audio  
+│  
+├─ /Contracts  
+│  
+├─ /Models  
+│  ├─ ChessPiece.cs  
+│  ├─ ChessBoard.cs  
+│  └─ GameManager.cs  
+│  
+├─ /View Models  
+│  ├─ ChessPieceViewModel.cs  
+│  └─ ChessBoardViewModel.cs  
+│  
+├─ /Views  
+│  ├─ MainWindow.axaml  
+│  ├─ MainWindow.axaml.cs  
+│  ├─ MainMenuView.axaml  
+│  ├─ MainMenuView.axaml.cs 
+│  ├─ ChessBoardView.axaml 
+│  └─ ChessBoardView.axaml.cs
+│  
+├─ /Docs  
+│  
+├─ Program.cs  
+├─ App.axaml  
+├─ App.axaml.cs  
+│  
 /-
