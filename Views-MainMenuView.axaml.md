@@ -12,7 +12,7 @@ The Button is binded with the `PlayGame` function.
 
 ## Code-Behind
 
-The Property `public MainWindow? MainWindow { get; set; }` is used to make a reference towards our [Main Window](Views---MainWindow.axaml) where everything will be displayed. The constructor takes a `MainWindow` object as a parameter and sets it as our Main Window.
+The Property `public MainWindow? MainWindow { get; set; }` is used to make a reference towards our [Main Window](Views-‐-MainWindow.axaml) where everything will be displayed. The constructor takes a `MainWindow` object as a parameter and sets it as our Main Window.
 
 ### Functions
 - `PlayGame`: The functions makes a new [Chess Board View](Views---ChessBoardViews.axaml) and sets it as the content for our Main Window.
