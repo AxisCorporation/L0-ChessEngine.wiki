@@ -2,14 +2,14 @@
 - [Home](Home)
 
 ## Models
-- [Chess Board](Models---ChessBoard.cs)
-- [Chess Piece](Models---ChessPiece.cs)
-- [Game Manager](Models---GameManager.cs)
+- [Chess Board](Models-‐-ChessBoard.cs)
+- [Chess Piece](Models-‐-ChessPiece.cs)
+- [Game Manager](Models-‐-GameManager.cs)
 
 ## View Models
-- [Chess Board](ViewModels---ChessBoardViewModel.cs)
-- [Chess Piece](ViewModels---ChessPieceViewModel.cs)
+- [Chess Board](View-Models-‐-ChessBoardViewModel.cs)
+- [Chess Piece](View-Models-‐-ChessPieceViewModel.cs)
 
 ## Views
-- [Main Window](Views---MainWindow.axaml)
-- [Main Menu](Views---MainMenuView.axaml)
+- [Main Window](Views-‐-MainWindow.axaml)
+- [Main Menu](Views-‐-MainMenuView.axaml)
