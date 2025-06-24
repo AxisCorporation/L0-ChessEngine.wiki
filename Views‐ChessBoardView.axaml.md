@@ -1,5 +1,7 @@
 This file contain code for **Chess Board View**. It contains **XML** code in **ChessBoardView.axaml** that displays the Chess Board on the main window and **Code-Behind** in **ChessBoardView.axaml.cs** which contains the logic behind the chess board.
+
 [XML](https://github.com/AxisCorporation/L0-ChessEngine/blob/main/Views/ChessBoardView.axaml)
+
 [Code-Behind](https://github.com/AxisCorporation/L0-ChessEngine/blob/main/Views/ChessBoardView.axaml.cs)
 
 **XML**
@@ -24,6 +26,7 @@ Creates a Grid layout container as the root element of the window content, with 
 
 This creates a text block in the first row(0th row) and a viewbox in the second row. **Stretch="Uniform** Scales content uniformly(in the viewbox).
  A grid named "ChessBoardGrid" is created in the viewbox. That defines 8 rows and 8 columns of equal heights and widths. `*` means that they share the available space. 
+
 **Code-Behind**
 ***
 `_chessBoardVM`: The View Model for the Chess Board.
