@@ -12,7 +12,7 @@
 
 ***
 # Fields
-* `DefaultFen`: Stores the standard Forsyth-Edwards Notation (FEN) string representing the default starting position of a chess game. Used inside ResetBoard() and ReadFEN methods to initialize the board.
+* `DefaultFen`: Stores the standard Forsyth-Edwards Notation (FEN) string representing the default starting position of a chess game. Used inside `ResetBoard()` and `ReadFEN` methods to initialize the board.
 
 `private const string DefaultFEN = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR";`
 
@@ -34,9 +34,30 @@
 * ChessBoard(): Initializes a new instance of the ChessBoard class.
   * Creates an empty 8x8 chessboard array(`Grid`).
   * Sets `IsCheck` and `IsCheckMate` to false.
-  * Populates the board into initial state by calling `ResetBoard`() method.
+  * Populates the board into the initial state by calling the `ResetBoard`() method.
 
 # Methods
+* `ResetBoard()`: Calls `ReadFEN` and uses `DefaultFEN` for its parameter to initialize/reset the board.
+
+***
+* `ReadFEN(string fen)`: Parses a Forsyth-Edwards Notation (FEN) string to set up the chessboard accordingly.
+   * Parameter:
+     * Takes a variable fen of type string in a valid FEN format.
+   * Returns: 
+     * `true` if the FEN string was successfully parsed and the board was updated.
+     * `false` if the FEN string was invalid or could not be parsed.
+   * Behavior:
+     * Splits the FEN string into rows.
+     * Processes each row:
+       * If a character is a digit, it represents empty squares.
+       * If a character is a letter, it represents a specific piece (uppercase = white, lowercase = black).
+     * Fills the `Grid` array accordingly.
+     * If the FEN string is not in the proper format (wrong number of rows, invalid characters), returns `false`.
+* used to populate the `Grid` array based on the fen string parameter provided to it.
+
+
+
+
 
 
 
