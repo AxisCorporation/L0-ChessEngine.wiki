@@ -13,3 +13,4 @@
 ## Views
 - [Main Window](Views-‐-MainWindow.axaml)
 - [Main Menu](Views-‐-MainMenuView.axaml)
+- [Chess Board](Views---ChessBoardView.axaml)
