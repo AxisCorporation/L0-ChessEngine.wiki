@@ -2,14 +2,15 @@ This file contain code for **Chess Board View**. It contains **XML** code in **C
 
 **XML**
 ***
-> <Grid Margin="10">
-> <Grid.RowDefinitions>
-> <RowDefinition Height="Auto"/>
-> <RowDefinition Height="*"/>
-> </Grid.RowDefinitions>
+`<Grid Margin="10">`
+`<Grid.RowDefinitions>`
+`<RowDefinition Height="Auto"/>`
+`<RowDefinition Height="*"/>`
+`</Grid.RowDefinitions>`
 Creates a Grid layout container as the root element of the window content, with a 10-pixel margin on all sides.Defines two rows in the grid:
 * First row with **Auto** height (sized to fit its content)
 * Second row with `*` height (takes up all remaining space)
+
 `<TextBlock Grid.Row="0" Text="Chess Game" FontSize="24" HorizontalAlignment="Center" Margin="0,10,0,20"/>`
 `<Viewbox Grid.Row="1" Stretch="Uniform" Margin="20">`
 
