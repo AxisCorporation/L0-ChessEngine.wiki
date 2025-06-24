@@ -22,4 +22,7 @@ Creates a Grid layout container as the root element of the window content, with 
 
 This creates a text block in the first row(0th row) and a viewbox in the second row. **Stretch="Uniform** Scales content uniformly(in the viewbox).
  A grid named "ChessBoardGrid" is created in the viewbox. That defines 8 rows and 8 columns of equal heights and widths. `*` means that they share the available space. 
-
+**Code-Behind**
+***
+`_chessBoardVM`: The View Model for the Chess Board.
+`_chessBoardGrid`: A nullable reference to the Grid that will contain the chess board UI. 
