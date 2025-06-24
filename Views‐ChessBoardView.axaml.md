@@ -1,4 +1,6 @@
 This file contain code for **Chess Board View**. It contains **XML** code in **ChessBoardView.axaml** that displays the Chess Board on the main window and **Code-Behind** in **ChessBoardView.axaml.cs** which contains the logic behind the chess board.
+[XML](https://github.com/AxisCorporation/L0-ChessEngine/blob/main/Views/ChessBoardView.axaml)
+[Code-Behind](https://github.com/AxisCorporation/L0-ChessEngine/blob/main/Views/ChessBoardView.axaml.cs)
 
 **XML**
 ***
@@ -25,4 +27,15 @@ This creates a text block in the first row(0th row) and a viewbox in the second 
 **Code-Behind**
 ***
 `_chessBoardVM`: The View Model for the Chess Board.
+
 `_chessBoardGrid`: A nullable reference to the Grid that will contain the chess board UI. 
+
+`DataContext = _chessBoardVM`:Sets the DataContext to the ViewModel for data binding.
+
+`Loaded += (s, e) => { ... }`: This attaches an event handler to the `Loaded` event of the window which runs once when the window is done loading.
+
+`CreateChessBoardUI()`: This function creates the UI elements.
+This Function:
+* Iterates through all 64 positions on the grid and determines whether this position should be light or dark and assigns colors accordingly(`Brushes.Wheat` or `Brushes.SaddleBrown`).
+* A grid UI is created for that square and its background is set to the color that is determined.
+* The square is then added to visiual grid after positioning at the correct row and coloumn.
