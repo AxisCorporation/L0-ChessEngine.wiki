@@ -5,6 +5,7 @@
 - [Chess Board](Models-‐-ChessBoard.cs)
 - [Chess Piece](Models-‐-ChessPiece.cs)
 - [Game Manager](Models-‐-GameManager.cs)
+- [Move](Models---Move.cs)
 
 ## View Models
 - [Chess Board](View-Models-‐-ChessBoardViewModel.cs)
