@@ -32,6 +32,6 @@ This is used to intialize the `ValidationMap` dictionary, mapping each key to it
 
 * `IsValidGenericMove(Move move)`
 
-This validates a set of rules that all pieces must follow, and as such, every other validation function first calls this. This returns `false` if
-1. If the initial and destination coordinates are the same
-2. If the targeted destination is a square that contains a piece of the same color as the piece trying to move
+This validates a set of rules that all pieces must follow, and as such, every other validation function first calls this. This returns `false` if:
+1. The initial and destination coordinates are the same
+2. The targeted destination is a square that contains a piece of the same color as the piece trying to move
