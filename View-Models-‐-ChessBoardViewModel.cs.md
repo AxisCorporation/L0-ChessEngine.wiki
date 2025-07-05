@@ -1,5 +1,5 @@
 ## Properties
-* `GridPieces` -> `ObservableCollection<ChessPieceViewModel>
+* `GridPieces` -> `ObservableCollection<ChessPieceViewModel>`
 
 A 1D observable collection representation of the grid from the `ChessBoard` class. This collection will be updated every move to ensure it is synced with the back-end model.
 
