@@ -8,8 +8,8 @@
 - [Move](Models-Move.cs)
 
 ## View Models
-- [Chess Board](ViewModels-ChessBoardViewModel.cs)
-- [Chess Piece](ViewModels-ChessPieceViewModel.cs)
+- [Chess Board](ViewModels-GameViewModel.cs)
+- [Chess Piece](ViewModels-SquareViewModel.cs)
 
 ## Views
 - [Main Window](Views-MainWindow.axaml)
