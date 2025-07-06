@@ -3,14 +3,10 @@
 
 * Type: `IChessPiece[,]`(array of chess pieces)
 
-***
 * `IsCheck`: A boolean flag that shows whether the current player is in check. Initialized to false by default. 
-
-***
 
 * `IsCheckMate`:A boolean flag that shows whether the current player is in checkmate. Initialized to false by default.
 
-***
 # Fields
 * `DefaultFen`: Stores the standard Forsyth-Edwards Notation (FEN) string representing the default starting position of a chess game. Used inside `ResetBoard()` and `ReadFEN` methods to initialize the board.
 
@@ -28,7 +24,6 @@
 
   * Eighth row (`RNBQKBNR)` — White back rank
 
-***
 # Constructer
 
 * ChessBoard(): Initializes a new instance of the ChessBoard class.
@@ -39,7 +34,6 @@
 # Methods
 * `ResetBoard()`: Calls `ReadFEN` and uses `DefaultFEN` for its parameter to initialize/reset the board.
 
-***
 * `ReadFEN(string fen)`: Parses a Forsyth-Edwards Notation (FEN) string to set up the chessboard accordingly.
    * Parameter:
      * Takes a variable fen of type string in a valid FEN format.
