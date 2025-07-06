@@ -8,8 +8,8 @@
 - [Move](Models‐Move.cs)
 
 ## View Models
-- [Game](ViewModels-GameViewModel.cs)
-- [Square](ViewModels-SquareViewModel.cs)
+- [Game](ViewModels‐GameViewModel.cs)
+- [Square](ViewModels‐SquareViewModel.cs)
 
 ## Views
 - [Main Window](Views-MainWindow.axaml)
