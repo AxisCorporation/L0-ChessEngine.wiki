@@ -34,3 +34,20 @@
 
 ***
 # Methods
+* `bool StartGame()`:
+  * Begins a new game
+    * Calls `ResetBoard()` on the chess board to reset the board.
+    * Sets `IsWhiteTurn = true`.
+    * Sets `GameRunning = true`.
+  * Returns `true` to indicate game has started.
+
+***
+* `bool EndGame()`:
+  * Ends the current game and prevents further moves.
+  * Returns `true` to indicate the game has been successfully ended.
+  * Sets `GameRunning = false`.
+
+***
+* `void SwitchTurn()`:
+  * Changes the active player's turn.
+  * Toggles the `IsWhiteTurn` flag between `true` and `false`
