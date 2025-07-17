@@ -80,14 +80,14 @@ This File contains the code that represents our main menu as a [Avalonia UserCon
 
 ## General Styling and Interactivity:
 ```
-  <Button.Styles>
+ <Button.Styles>
     <Style Selector="Button:pointerover">
         <Setter Property="Background" Value="#E6B07C"/>
     </Style>`
     <Style Selector="Button:pressed">`
         <Setter Property="Background" Value="#CC7A33"/>
     </Style>
-</Button.Styles>
+ </Button.Styles>
 ```
 
 * Consistent in button design.
