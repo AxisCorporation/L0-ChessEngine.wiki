@@ -91,6 +91,7 @@ This File contains the code that represents our main menu as a [Avalonia UserCon
 ```
 
 * Consistent in button design.
+* (I hate myself after having to write all this)
 
 ***
 
