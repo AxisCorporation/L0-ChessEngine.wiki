@@ -3,9 +3,9 @@
 
 * Type: `IChessPiece[,]`(array of chess pieces)
 
-* `IsCheck`: A boolean flag that shows whether the current player is in check. Initialized to false by default. 
+* `IsCheck`: A boolean flag that shows whether the current player is in check. Initialized to false by default. Used in move validation. 
 
-* `IsCheckMate`:A boolean flag that shows whether the current player is in checkmate. Initialized to false by default.
+* `IsCheckMate`:A ': A boolean flag that shows whether the current player is in checkmate. Initialized to false by default.
 
 # Fields
 * `DefaultFen`: Stores the standard Forsyth-Edwards Notation (FEN) string representing the default starting position of a chess game. Used inside `ResetBoard()` and `ReadFEN` methods to initialize the board.
@@ -32,6 +32,27 @@
   * Populates the board into the initial state by calling the `ResetBoard`() method.
 
 # Methods
+* `MakeMove(Move move)`:
+  * If `move.IsCastling` is `true`, it delegates to `HandleCastling`.
+  * Also Handles:
+    * Pawn Promotion
+    * En passant
+    * General piece updates
+
+* `HandleCastling(Move move)`:
+  * Performs rook and king movement during castling
+  *Moves:
+  *King two squares in either the kingside or queenside for castling.
+   * Moves the rook to the appropriate square based on the king's movement and the original king position.
+   * Sets `HasMoved = true` for both king and rook.
+
+* `WouldCauseCheck(Move move)`:
+  * Simulates the result of a move and determines whether the player's king would be in check.
+    * Temporarily applies the move.
+    * Calls `CheckScan()` to evaluate whether the king is now in check.
+    * Restores the original state of the board.
+    * Returns `true` if the move exposes the king to check.
+
 * `ResetBoard()`: Calls `ReadFEN` and uses `DefaultFEN` for its parameter to initialize/reset the board.
 
 * `ReadFEN(string fen)`: Parses a Forsyth-Edwards Notation (FEN) string to set up the chessboard accordingly.
